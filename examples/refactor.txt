@@ -1,0 +1,16 @@
+# A scripted editing session. Run from the repository root:
+#   build/medit --no-color examples/sample.cpp < examples/refactor.txt
+# Lines starting with '#' are comments.
+
+show 6 13
+find value
+replaceall "value" "item"
+replaceall "items" "values"
+show 6 13
+insert 8     // walk every element once
+show 6 14
+history
+undo
+undo
+history
+stats
